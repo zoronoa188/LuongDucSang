@@ -1,0 +1,15 @@
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\bin\Debug\2312735_LuongDucSang.exe.config
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\bin\Debug\2312735_LuongDucSang.exe
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\bin\Debug\2312735_LuongDucSang.pdb
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\bin\Debug\Newtonsoft.Json.dll
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\bin\Debug\Newtonsoft.Json.xml
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\2312735_LuongDucSang.csproj.AssemblyReference.cache
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\_2312735_LuongDucSang.Form1.resources
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\_2312735_LuongDucSang.Properties.Resources.resources
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\2312735_LuongDucSang.csproj.GenerateResource.cache
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\2312735_LuongDucSang.csproj.CoreCompileInputs.cache
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\2312735_.4E4DEE84.Up2Date
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\2312735_LuongDucSang.exe
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\2312735_LuongDucSang.pdb
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\2312735_LuongDucSang.exe.config
+C:\FileBT\Filesua\2312735_LuongDucSang\2312735_LuongDucSang\obj\Debug\_2312735_LuongDucSang.frmTimKiem.resources

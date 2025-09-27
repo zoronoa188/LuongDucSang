@@ -1,0 +1,34 @@
+[
+  {
+    "MSSV": "4710001",
+    "HoVaTenLot": "Nguyen Van",
+    "Ten": "An",
+    "NgaySinh": "2004-05-21T00:00:00",
+    "Lop": "CTK47C",
+    "SoCMND": "123456789",
+    "SoDT": "0912345678",
+    "DiaChi": "Da Lat",
+    "GioiTinh": "Nam",
+    "MonDangKy": [
+      "Toan",
+      "Ly",
+      "Hoa"
+    ]
+  },
+  {
+    "MSSV": "4710002",
+    "HoVaTenLot": "Le Thi",
+    "Ten": "Binh",
+    "NgaySinh": "2004-07-10T00:00:00",
+    "Lop": "CTK47C",
+    "SoCMND": "987654321",
+    "SoDT": "0987654321",
+    "DiaChi": "Da Lat",
+    "GioiTinh": "Nữ",
+    "MonDangKy": [
+      "Van",
+      "Su",
+      "Dia"
+    ]
+  }
+]
